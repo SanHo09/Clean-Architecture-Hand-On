@@ -1,0 +1,13 @@
+﻿namespace Domain.Entities
+{
+    public class BankAccount
+    {
+        public int Id { get; set; }
+        public string AccountNumber { get; set; } = string.Empty;
+        public string AccountHolder { get; set; } = string.Empty;
+        public decimal Balance { get; set; }
+        public string BankName { get; set; } = string.Empty;
+        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+        public DateTime? LastTransactionDate { get; set; }
+    }
+}

@@ -1,0 +1,44 @@
+﻿using BankingAppWithoutCleanArchitecture.Models;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace BankingAppWithoutCleanArchitecture.Repositories
+{
+    // Concrete (non-abstracted) repository that couples data access to concrete model types
+    public class ConcreteAccountRepository
+    {
+        private readonly List<BankAccount> _store = new();
+        private int _nextId = 1;
+
+        public ConcreteAccountRepository()
+        {
+            // seed with a sample account
+            _store.Add(new BankAccount { Id = _nextId++, OwnerName = "Alice", Balance = 1000m });
+        }
+
+        public IEnumerable<BankAccount> GetAll() => _store;
+
+        public BankAccount? GetById(int id) => _store.FirstOrDefault(a => a.Id == id);
+
+        public BankAccount Add(BankAccount account)
+        {
+            account.Id = _nextId++;
+            _store.Add(account);
+            return account;
+        }
+
+        public void Update(BankAccount account)
+        {
+            var existing = GetById(account.Id);
+            if (existing == null) throw new InvalidOperationException("Account not found");
+            existing.OwnerName = account.OwnerName;
+            existing.Balance = account.Balance;
+        }
+
+        public void Delete(int id)
+        {
+            var existing = GetById(id);
+            if (existing != null) _store.Remove(existing);
+        }
+    }
+}

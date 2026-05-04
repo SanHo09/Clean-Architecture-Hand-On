@@ -1,0 +1,46 @@
+﻿using BankingAppWithoutCleanArchitecture.Data;
+using BankingAppWithoutCleanArchitecture.Models;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace BankingAppWithoutCleanArchitecture.Repositories
+{
+    // Concrete Repository that encapsulates data access using DbContext
+    // Still no interface - remains tightly coupled to concrete implementation
+    public class ConcreteAccountRepository
+    {
+        private readonly BankingDbContext _context;
+
+        public ConcreteAccountRepository(BankingDbContext context)
+        {
+            _context = context;
+        }
+
+        public IEnumerable<BankAccount> GetAll() => _context.BankAccounts.ToList();
+
+        public BankAccount? GetById(int id) => _context.BankAccounts.FirstOrDefault(a => a.Id == id);
+
+        public BankAccount Add(BankAccount account)
+        {
+            _context.BankAccounts.Add(account);
+            _context.SaveChanges();
+            return account;
+        }
+
+        public void Update(BankAccount account)
+        {
+            _context.BankAccounts.Update(account);
+            _context.SaveChanges();
+        }
+
+        public void Delete(int id)
+        {
+            var account = GetById(id);
+            if (account != null)
+            {
+                _context.BankAccounts.Remove(account);
+                _context.SaveChanges();
+            }
+        }
+    }
+}

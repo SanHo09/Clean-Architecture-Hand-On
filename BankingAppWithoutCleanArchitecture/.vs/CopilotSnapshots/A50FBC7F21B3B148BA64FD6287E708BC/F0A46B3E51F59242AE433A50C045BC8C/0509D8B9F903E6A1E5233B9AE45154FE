@@ -1,0 +1,62 @@
+﻿using BankingAppWithoutCleanArchitecture.Data;
+using BankingAppWithoutCleanArchitecture.Models;
+
+namespace BankingAppWithoutCleanArchitecture.Services
+{
+    // Service layer without interface (shows it's still tightly coupled, but one step better than controller directly using repository)
+    public class AccountService
+    {
+        private readonly BankingDbContext _context;
+
+        public AccountService(BankingDbContext context)
+        {
+            _context = context;
+        }
+
+        public IEnumerable<BankAccount> GetAllAccounts()
+        {
+            return _context.BankAccounts.ToList();
+        }
+
+        public BankAccount? GetAccountById(int id)
+        {
+            return _context.BankAccounts.FirstOrDefault(a => a.Id == id);
+        }
+
+        public BankAccount CreateAccount(string ownerName, decimal initialBalance)
+        {
+            if (string.IsNullOrWhiteSpace(ownerName))
+                throw new ArgumentException("Owner name is required", nameof(ownerName));
+            
+            var account = new BankAccount { OwnerName = ownerName, Balance = initialBalance };
+            _context.BankAccounts.Add(account);
+            _context.SaveChanges();
+            return account;
+        }
+
+        public void Deposit(int accountId, decimal amount)
+        {
+            var account = GetAccountById(accountId);
+            if (account == null) throw new InvalidOperationException("Account not found");
+            
+            account.ApplyDeposit(amount);
+            _context.SaveChanges();
+        }
+
+        public void Withdraw(int accountId, decimal amount)
+        {
+            var account = GetAccountById(accountId);
+            if (account == null) throw new InvalidOperationException("Account not found");
+            
+            account.ApplyWithdrawal(amount);
+            _context.SaveChanges();
+        }
+
+        public decimal GetBalance(int accountId)
+        {
+            var account = GetAccountById(accountId);
+            if (account == null) throw new InvalidOperationException("Account not found");
+            return account.Balance;
+        }
+    }
+}

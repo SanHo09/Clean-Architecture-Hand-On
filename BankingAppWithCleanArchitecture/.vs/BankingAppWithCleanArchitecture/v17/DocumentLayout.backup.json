@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F93DD368-7EDA-44D7-9EF9-0370EB356B16}|Presentation\\Presentation.csproj|c:\\users\\sang\\source\\repos\\bankingappwithcleanarchitecture\\presentation\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93DD368-7EDA-44D7-9EF9-0370EB356B16}|Presentation\\Presentation.csproj|solutionrelative:presentation\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93DD368-7EDA-44D7-9EF9-0370EB356B16}|Presentation\\Presentation.csproj|c:\\users\\sang\\source\\repos\\bankingappwithcleanarchitecture\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93DD368-7EDA-44D7-9EF9-0370EB356B16}|Presentation\\Presentation.csproj|solutionrelative:presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Infrastruture\\Infrastruture.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastruture\\Infrastruture.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Interfaces\\IBankAccountRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Interfaces\\IBankAccountRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Infrastruture\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastruture\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Controllers\\WeatherForecastController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankingAppWithCleanArchitecture\\Controllers\\WeatherForecastController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Entities\\BankAccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BankingAppWithCleanArchitecture\\Presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Presentation\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Presentation\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Presentation\\WeatherForecast.cs",
+              "RelativeToolTip": "Presentation\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T16:40:19.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Presentation\\Program.cs",
+              "RelativeToolTip": "Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T16:40:19.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Program.cs",
+              "RelativeDocumentMoniker": "Application\\Program.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Program.cs",
+              "RelativeToolTip": "Application\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T14:27:15.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs",
+              "RelativeDocumentMoniker": "BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs",
+              "RelativeToolTip": "BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T14:07:54.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Infrastruture\\Program.cs",
+              "RelativeDocumentMoniker": "Infrastruture\\Program.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Infrastruture\\Program.cs",
+              "RelativeToolTip": "Infrastruture\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T14:27:22.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T14:17:08.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Program.cs",
+              "RelativeDocumentMoniker": "Domain\\Program.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Program.cs",
+              "RelativeToolTip": "Domain\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T14:27:05.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T14:17:09.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Infrastruture.csproj",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Infrastruture\\Infrastruture.csproj",
+              "RelativeDocumentMoniker": "Infrastruture\\Infrastruture.csproj",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Infrastruture\\Infrastruture.csproj",
+              "RelativeToolTip": "Infrastruture\\Infrastruture.csproj",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T14:17:27.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBankAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Interfaces\\IBankAccountRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IBankAccountRepository.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Interfaces\\IBankAccountRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IBankAccountRepository.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T14:40:16.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "BankingAppWithCleanArchitecture\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "BankingAppWithCleanArchitecture\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T14:38:32.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Entities\\BankAccount.cs",
+              "RelativeToolTip": "Domain\\Entities\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T14:27:30.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Presentation.csproj",
+              "RelativeDocumentMoniker": "BankingAppWithCleanArchitecture\\Presentation.csproj",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\BankingAppWithCleanArchitecture\\Presentation.csproj",
+              "RelativeToolTip": "BankingAppWithCleanArchitecture\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T14:18:45.457Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
