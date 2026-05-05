@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "7U87oJpZQY4=",
+  "dgSpecHash": "eZ0JxKDBfJQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Application.csproj",
+  "projectFilePath": "C:\\Users\\sang.pham\\Desktop\\Study\\Clean-Architecture-Hand-On\\BankingAppWithCleanArchitecture\\Application\\BankingApp.Application.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

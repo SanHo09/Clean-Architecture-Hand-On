@@ -1,6 +1,0 @@
-@BankingAppWithCleanArchitecture_HostAddress = http://localhost:5202
-
-GET {{BankingAppWithCleanArchitecture_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

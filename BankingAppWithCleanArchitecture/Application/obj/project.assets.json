@@ -2,73 +2,48 @@
   "version": 3,
   "targets": {
     "net9.0": {
-      "Domain/1.0.0": {
+      "BankingApp.Domain/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
         "compile": {
-          "bin/placeholder/Domain.dll": {}
+          "bin/placeholder/BankingApp.Domain.dll": {}
         },
         "runtime": {
-          "bin/placeholder/Domain.dll": {}
-        },
-        "frameworkReferences": [
-          "Microsoft.AspNetCore.App"
-        ]
-      },
-      "Infrastruture/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v9.0",
-        "dependencies": {
-          "Domain": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/Infrastruture.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Infrastruture.dll": {}
-        },
-        "frameworkReferences": [
-          "Microsoft.AspNetCore.App"
-        ]
+          "bin/placeholder/BankingApp.Domain.dll": {}
+        }
       }
     }
   },
   "libraries": {
-    "Domain/1.0.0": {
+    "BankingApp.Domain/1.0.0": {
       "type": "project",
-      "path": "../Domain/Domain.csproj",
-      "msbuildProject": "../Domain/Domain.csproj"
-    },
-    "Infrastruture/1.0.0": {
-      "type": "project",
-      "path": "../Infrastruture/Infrastruture.csproj",
-      "msbuildProject": "../Infrastruture/Infrastruture.csproj"
+      "path": "../Domain/BankingApp.Domain.csproj",
+      "msbuildProject": "../Domain/BankingApp.Domain.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net9.0": [
-      "Domain >= 1.0.0",
-      "Infrastruture >= 1.0.0"
+      "BankingApp.Domain >= 1.0.0"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Sang\\.nuget\\packages\\": {},
+    "C:\\Users\\sang.pham\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Application.csproj",
-      "projectName": "Application",
-      "projectPath": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\Application.csproj",
-      "packagesPath": "C:\\Users\\Sang\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Application\\obj\\",
+      "projectUniqueName": "C:\\Users\\sang.pham\\Desktop\\Study\\Clean-Architecture-Hand-On\\BankingAppWithCleanArchitecture\\Application\\BankingApp.Application.csproj",
+      "projectName": "BankingApp.Application",
+      "projectPath": "C:\\Users\\sang.pham\\Desktop\\Study\\Clean-Architecture-Hand-On\\BankingAppWithCleanArchitecture\\Application\\BankingApp.Application.csproj",
+      "packagesPath": "C:\\Users\\sang.pham\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\sang.pham\\Desktop\\Study\\Clean-Architecture-Hand-On\\BankingAppWithCleanArchitecture\\Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Sang\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\sang.pham\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -83,11 +58,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Domain.csproj": {
-              "projectPath": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Domain\\Domain.csproj"
-            },
-            "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Infrastruture\\Infrastruture.csproj": {
-              "projectPath": "C:\\Users\\Sang\\source\\repos\\BankingAppWithCleanArchitecture\\Infrastruture\\Infrastruture.csproj"
+            "C:\\Users\\sang.pham\\Desktop\\Study\\Clean-Architecture-Hand-On\\BankingAppWithCleanArchitecture\\Domain\\BankingApp.Domain.csproj": {
+              "projectPath": "C:\\Users\\sang.pham\\Desktop\\Study\\Clean-Architecture-Hand-On\\BankingAppWithCleanArchitecture\\Domain\\BankingApp.Domain.csproj"
             }
           }
         }
@@ -119,14 +91,11 @@
         "assetTargetFallback": true,
         "warn": true,
         "frameworkReferences": {
-          "Microsoft.AspNetCore.App": {
-            "privateAssets": "none"
-          },
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
